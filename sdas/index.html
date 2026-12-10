@@ -156,4 +156,110 @@ button.btn1{width:100%;border:0;font-family:inherit;cursor:pointer;display:block
 })();
 </script>
 </body>
-  </html>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SDAS &mdash; Proposition</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:
+    radial-gradient(120% 70% at 80% 0%, #FFFDF8 0%, rgba(255,253,248,0) 58%),
+    radial-gradient(90% 55% at 6% 100%, #F1E4CE 0%, rgba(241,228,206,0) 62%),
+    linear-gradient(165deg,#FAF2E6 0%,#F8EEDF 48%,#F2E6D3 100%);
+  background-attachment:fixed;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;right:-46%;top:-14%;width:86%;aspect-ratio:1;
+  border-radius:50%;border:22px solid rgba(9,32,63,.045);pointer-events:none;z-index:0;
+}
+.page{position:relative;z-index:1;max-width:440px;margin:0 auto;padding:22px 20px 30px}
+
+/* wordmark */
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:15px;letter-spacing:.46em;color:#0A2350;font-weight:600}
+.rule{display:flex;align-items:center;gap:7px;margin-top:9px}
+.rule i{width:5px;height:5px;background:#C39A4E;transform:rotate(45deg);display:block}
+.rule s{display:block;height:1px;width:78px;background:linear-gradient(90deg,#C39A4E,rgba(195,154,78,0));text-decoration:none}
+
+/* hero */
+.hero{position:relative;margin-top:8px}
+.col{display:flex;flex-direction:column;min-width:0;padding-right:37%}
+.omar{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:76px;line-height:.92;
+  letter-spacing:-1.5px;color:#08203F;margin:24px 0 0}
+.lead{font-size:13.4px;line-height:1.58;color:#152C55;margin:16px 0 0;max-width:100%}
+.lead b{font-weight:700;color:#08203F}
+.pic{position:absolute;right:-6px;bottom:0;height:100%}
+.pic img{height:100%;width:auto;display:block;filter:drop-shadow(0 16px 20px rgba(18,36,74,.16))}
+
+/* boutons */
+.btm{margin-top:30px}
+.wa{display:flex;align-items:center;gap:9px;text-decoration:none;color:#fff;
+  background:linear-gradient(180deg,#31C45E 0%,#1FAE4D 100%);
+  border-radius:999px;padding:10px 12px;box-shadow:0 9px 18px rgba(31,174,77,.30)}
+.wa .g{flex:0 0 auto;width:27px;height:27px;border-radius:50%;background:rgba(255,255,255,.16);
+  border:1.4px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center}
+.wa .t{min-width:0}
+.wa .t b{display:block;font-size:14px;font-weight:700;line-height:1.1;letter-spacing:.1px}
+.wa .t span{display:block;font-size:10.6px;line-height:1.25;opacity:.95;white-space:nowrap}
+.wa .ar{margin-left:auto;opacity:.85;font-size:15px;line-height:1}
+.call{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:9px;text-decoration:none;
+  background:#0B2350;color:#fff;border-radius:999px;padding:10px 12px;
+  box-shadow:0 8px 16px rgba(11,35,80,.20)}
+.call .t b{display:block;font-size:14px;font-weight:700;line-height:1.1}
+.call .t span{display:block;font-size:10.6px;line-height:1.25;opacity:.92;white-space:nowrap}
+.call svg{flex:0 0 auto;margin-top:1px}
+
+/* icones */
+.socials{display:flex;gap:5px;margin-top:17px}
+.soc{flex:1 1 0;text-align:center;min-width:0}
+.dot{width:30px;height:30px;border-radius:50%;background:#0B2350;margin:0 auto;
+  display:flex;align-items:center;justify-content:center}
+.sl{font-size:7.4px;color:#0B2350;margin-top:4px;letter-spacing:.1px;white-space:nowrap}
+.sadd{font-size:6.4px;color:#A2967F;margin-top:1px;white-space:nowrap}
+.soc.live .dot{background:#0B2350;box-shadow:0 0 0 2px rgba(195,154,78,.35)}
+.soc a{text-decoration:none}
+.media{margin-top:15px;padding-top:10px;border-top:1px solid rgba(195,154,78,.42);
+  font-size:9.4px;color:#7A7367;line-height:1.45;letter-spacing:.05px}
+.media b{color:#0B2350;font-weight:700;letter-spacing:.09em}
+
+/* form */
+.card{margin-top:26px;background:#FDF9F0;border:1px solid #EADFC8;border-radius:20px;
+  padding:20px 16px 18px;box-shadow:0 14px 30px rgba(90,70,40,.10)}
+.card label{display:block;font-size:12.6px;font-weight:700;color:#152C55;margin:0 0 6px 2px}
+.inp{background:#fff;border:1px solid #E6DCC7;border-radius:11px;padding:12px 13px;
+  font-size:13.6px;color:#9C9486;margin-bottom:13px}
+.inp.last{margin-bottom:15px}
+.consent{display:flex;gap:8px;align-items:flex-start;font-size:10.8px;line-height:1.4;color:#6E6A62;margin:0 2px 14px}
+.consent .box{flex:0 0 auto;width:13px;height:13px;border:1.4px solid #C9BFA9;border-radius:3px;margin-top:1px}
+.btn1{background:linear-gradient(180deg,#F79433,#EF7A12);color:#fff;text-align:center;font-weight:700;
+  font-size:15px;padding:15px;border-radius:13px;box-shadow:0 10px 20px rgba(239,122,18,.28)}
+.foot{text-align:center;font-size:8.6px;color:#9A9384;line-height:1.5;margin:16px 6px 0}
+
+@media (min-width:520px){
+  .page{max-width:480px}
+  .omar{font-size:78px}
+  .lead{font-size:14px}
+  .wa .t b{font-size:15px}
+}
+input.inp{display:block;width:100%;box-sizing:border-box;font-family:inherit;color:#152C55;-webkit-appearance:none;appearance:none}
+input.inp::placeholder{color:#9C9486;opacity:1}
+.consent .cl{font-size:inherit;font-weight:inherit;color:inherit;margin:0;display:inline;line-height:inherit}
+.consent input.box{-webkit-appearance:none;appearance:none;margin:1px 0 0 0;flex:0 0 auto;background:#fff;border:1.4px solid #C9BFA9;border-radius:3px;position:relative}
+.consent input.box:checked{background:#0B2350;border-color:#0B2350}
+.consent input.box:checked::after{content:"";position:absolute;left:3px;top:0;width:3px;height:7px;border:solid #fff;border-width:0 1.7px 1.7px 0;transform:rotate(45deg)}
+.err{display:none;color:#D93025;font-size:10.4px;line-height:1.35;margin:-4px 2px 11px}
+button.btn1{width:100%;border:0;font-family:inherit;cursor:pointer;display:block}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <div class="brand">SDAS</div>
+  <div class="rule"><i></i><s></s></div>
